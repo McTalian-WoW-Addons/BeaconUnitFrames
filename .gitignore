@@ -49,3 +49,6 @@ luac.out
 __pycache__
 
 luacov-html
+
+.claude/worktrees/
+.claude/.last-checks.json
