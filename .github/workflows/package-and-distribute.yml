@@ -16,4 +16,5 @@ jobs:
     with:
       addon-name: BeaconUnitFrames
       avatar-url: https://raw.githubusercontent.com/McTalian-WoW-Addons/BeaconUnitFrames/main/BeaconUnitFrames/icons/logo.png
+      per-channel-jobs: true
     secrets: inherit
